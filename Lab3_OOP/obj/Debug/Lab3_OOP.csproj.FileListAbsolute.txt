@@ -1,0 +1,8 @@
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\bin\Debug\Lab3_OOP.exe.config
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\bin\Debug\Lab3_OOP.exe
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\bin\Debug\Lab3_OOP.pdb
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\obj\Debug\Lab3_OOP.csproj.AssemblyReference.cache
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\obj\Debug\Lab3_OOP.csproj.CoreCompileInputs.cache
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\obj\Debug\Lab3_OOP.exe
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\obj\Debug\Lab3_OOP.pdb
+C:\Users\ACER\source\repos\Lab3_OOP\Lab3_OOP\obj\Debug\Lab3_OOP.exe.config

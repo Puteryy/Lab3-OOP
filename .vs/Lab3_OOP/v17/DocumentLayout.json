@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\.gitignore.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab3_OOP\\.gitignore.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|c:\\users\\acer\\source\\repos\\lab3_oop\\lab3_oop\\inputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\inputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\vectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\vectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\matrixrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\matrixrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\vectorcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\vectorcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\matrixcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\matrixcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\dimensionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\dimensionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\vector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\vector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\matrix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\matrix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\row.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\row.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\lab3_oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A949E3-C78F-4B5B-8213-84E68301E0D8}|Lab3_OOP\\Lab3_OOP.csproj|solutionrelative:lab3_oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore.txt",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\.gitignore.txt",
+              "RelativeDocumentMoniker": "Lab3_OOP\\.gitignore.txt",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\.gitignore.txt",
+              "RelativeToolTip": "Lab3_OOP\\.gitignore.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-25T07:42:21.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MatrixCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\MatrixCalculator.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\MatrixCalculator.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\MatrixCalculator.cs",
+              "RelativeToolTip": "Lab3_OOP\\MatrixCalculator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:12:22.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VectorCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\VectorCalculator.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\VectorCalculator.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\VectorCalculator.cs",
+              "RelativeToolTip": "Lab3_OOP\\VectorCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:12:32.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MatrixRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\MatrixRepository.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\MatrixRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\MatrixRepository.cs",
+              "RelativeToolTip": "Lab3_OOP\\MatrixRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:12:46.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VectorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\VectorRepository.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\VectorRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\VectorRepository.cs",
+              "RelativeToolTip": "Lab3_OOP\\VectorRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:12:56.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InputHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\InputHandler.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\InputHandler.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\InputHandler.cs",
+              "RelativeToolTip": "Lab3_OOP\\InputHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIAwwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:13:06.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DimensionValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\DimensionValidator.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\DimensionValidator.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\DimensionValidator.cs",
+              "RelativeToolTip": "Lab3_OOP\\DimensionValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:12:01.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vector.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Vector.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\Vector.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Vector.cs",
+              "RelativeToolTip": "Lab3_OOP\\Vector.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:11:43.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Matrix.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Matrix.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\Matrix.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Matrix.cs",
+              "RelativeToolTip": "Lab3_OOP\\Matrix.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:11:27.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Row.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Row.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\Row.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Row.cs",
+              "RelativeToolTip": "Lab3_OOP\\Row.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T07:05:57.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Program.cs",
+              "RelativeDocumentMoniker": "Lab3_OOP\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Lab3_OOP\\Lab3_OOP\\Program.cs",
+              "RelativeToolTip": "Lab3_OOP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:50:18.536Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
